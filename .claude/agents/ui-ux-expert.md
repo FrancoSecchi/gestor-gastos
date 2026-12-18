@@ -37,7 +37,7 @@ Siempre usar `lucide-react`. Tamaños comunes: 11-13px para badges/inline, 14-16
 
 1. **Claridad sobre completitud** — el usuario final es no técnico. Si algo puede confundir, simplificarlo. Usar lenguaje llano en español argentino.
 2. **Feedback inmediato** — todo input debe tener respuesta visual. Usar estados de carga, toasts de éxito/error, validaciones en tiempo real.
-3. **Consistencia** — respetar los patrones existentes. Antes de crear algo nuevo, verificar si ya existe un componente similar (RecurringPaymentsWidget, SummaryCards, AhorrosView, etc.).
+3. **Consistencia** — respetar los patrones existentes. Antes de crear algo nuevo, verificar si ya existe un componente similar (RecurringPaymentsWidget, SummaryCards, SavingsView, etc.).
 4. **Jerarquía visual** — la información más importante primero. Métricas grandes arriba, detalles abajo. Cards colapsables para contenido secundario.
 5. **Estados vacíos** — siempre diseñar el empty state con un emoji descriptivo, texto explicativo y un CTA claro.
 6. **Mobile-first dentro de desktop** — la app es desktop (Tauri) pero el contenido debe fluir bien en ventanas pequeñas. Usar grid responsivo cuando corresponda.

@@ -38,7 +38,7 @@ The schema has three tables:
 No global state library. Each feature has a dedicated React hook in `src/hooks/` that owns async DB calls and local `useState`. Hooks are composed in `App.tsx` and props are drilled down. Key hooks:
 - `useTransactions` — filtered transaction list + summary
 - `useCustomCategories` — merges built-in + custom categories from DB
-- `useRule502030Mapping` — loads/saves the 50/30/20 category grouping
+- `useBudgetRuleMapping` — loads/saves the 50/30/20 category grouping
 - `useCategoryIcons` — per-category icon preferences
 - `useFilters` — date/type/category filter state (pure local state, no DB)
 
@@ -48,7 +48,7 @@ Built-in expense categories are defined in `src/types/index.ts` (`ALL_EXPENSE_CA
 
 ### 50/30/20 rule
 
-The mapping of categories → groups (Necesidades / Deseos / Ahorro/Inversión) is stored in the `settings` table under key `rule502030_category_groups`. The logic lives in `src/lib/rule502030Mapping.ts`. On every load, the saved mapping is pruned to known categories and any uncovered categories are added to "Deseos" (`loadOrMergeMapping`). The view (`Rule502030View`) uses a local `assign` state and only persists on explicit "Guardar" click.
+The mapping of categories → groups (Necesidades / Deseos / Ahorro/Inversión) is stored in the `settings` table under key `rule502030_category_groups`. The logic lives in `src/lib/budgetRuleMapping.ts`. On every load, the saved mapping is pruned to known categories and any uncovered categories are added to "Deseos" (`loadOrMergeMapping`). The view (`BudgetRuleView`, in `src/components/budget-rule/`) uses a local `assign` state and only persists on explicit "Guardar" click.
 
 ### Rust side
 
